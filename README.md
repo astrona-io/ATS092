@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/keycloak">
+    <img src="https://astrona.io/courses/keycloak/domains/ATS092.svg" alt="ATS092: Keycloak Development & SPI Customization, part of the Keycloak course on Astrona" width="100%">
+  </a>
+</p>
+
 # ATS092 — Development & SPI Customization (Keycloak)
 
 Course material for the **Keycloak Development & SPI Customization** domain of
